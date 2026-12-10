@@ -17,3 +17,12 @@ Settings → Secrets and variables → Actions:
 Run it by hand any time: Actions → Comment to DM → Run workflow.
 
 Test locally without sending anything: `DRY_RUN=1 IG_ACCESS_TOKEN=... IG_USER_ID=... python3 bot.py`
+
+## Instant mode: webhook (worker/)
+`worker/worker.js` is a Cloudflare Worker (free plan). Instagram calls it the moment someone comments,
+and it sends the DM and public reply within seconds. The 30-minute GitHub run above stays on as a backup:
+it skips any comment the worker already answered.
+
+1. Cloudflare dashboard → Workers & Pages → Create → Worker → name it `insta-comment-bot` → Deploy → Edit code → paste `worker/worker.js` → Deploy.
+2. Worker → Settings → Variables and Secrets: `IG_USER_ID` (text) = `17841455588903425`, `IG_ACCESS_TOKEN` (secret), `VERIFY_TOKEN` (secret, any word), optional `APP_SECRET`.
+3. Meta app dashboard → Webhooks → object **Instagram** → callback URL = the worker address, verify token = your word → Verify and save → subscribe to **comments**.

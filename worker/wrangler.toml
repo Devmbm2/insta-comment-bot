@@ -1,0 +1,6 @@
+name = "insta-comment-bot"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+IG_USER_ID = "17841455588903425"
