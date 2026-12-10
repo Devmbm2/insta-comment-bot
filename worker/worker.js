@@ -11,17 +11,17 @@
  *   APP_SECRET       (secret, optional) Meta app secret, to reject fake calls
  *   KEYWORDS, DM_TEXT, PUBLIC_REPLY (optional vars)
  */
+import RULES from "../keywords.json";
 const API = "https://graph.facebook.com/v21.0";
 
-// Keyword-specific DMs. Any other keyword gets DEFAULT_DM (or the DM_TEXT variable).
-const KEYWORD_DMS = {
-  bot: "Hey {name}! Here's the free comment-to-DM bot 🤖\n\nhttps://github.com/Devmbm2/insta-comment-bot\n\nThe README walks you through setup step by step. Stuck anywhere? Just reply here.\n\n— Hamza, Sanwar Technologies",
-  board: "Hey {name}! Here's your free Daily Task Board 🎁\n\nhttps://devmbm2.github.io/daily-task-board/\n\nNo sign-up needed, it opens right in your browser. Questions? Just reply here.\n\n— Hamza, Sanwar Technologies",
-};
+function ruleFor(text) {
+  for (const [keys, rule] of Object.entries(RULES)) {
+    if (keys.split("|").some(k => new RegExp("(?<![A-Za-z])" + k + "(?![A-Za-z])", "i").test(text || ""))) return rule;
+  }
+  return null;
+}
 
-const DEFAULT_DM =
-  "Hey {name}! Thanks for commenting 🙌\n\nHere's the automation I talked about in the reel. " +
-  "Tell me a little about your business and I'll show you exactly how it would work for you.\n\n— Hamza, Sanwar Technologies";
+// Keywords and the DM for each live in ../keywords.json (shared with bot.py).
 
 export default {
   async fetch(request, env, ctx) {
@@ -52,21 +52,18 @@ export default {
 };
 
 async function handle(body, env) {
-  const keywords = (env.KEYWORDS || "AUTOMATE,CONTENT,WORKFLOW,LINK,BOT,BOARD")
-    .split(",").map(k => k.trim().toLowerCase()).filter(Boolean);
   for (const entry of body.entry || []) {
     for (const change of entry.changes || []) {
       if (change.field !== "comments" && change.field !== "live_comments") continue;
       const v = change.value || {};
-      const text = (v.text || "").toLowerCase();
       const from = v.from || {};
       if (!v.id || String(from.id) === String(env.IG_USER_ID)) continue; // ignore our own replies
       if (v.parent_id) continue;                                          // only top-level comments
-      if (!keywords.some(k => new RegExp("\\b" + k + "\\b", "i").test(text))) continue;
+      const rule = ruleFor(v.text);
+      if (!rule) continue;
 
       const name = from.username || "there";
-      const hit = Object.keys(KEYWORD_DMS).find(k => new RegExp("\\b" + k + "\\b", "i").test(text));
-      const dmText = (hit ? KEYWORD_DMS[hit] : (env.DM_TEXT || DEFAULT_DM)).replaceAll("{name}", name);
+      const dmText = rule.dm.replaceAll("{name}", name);
       const dm = await post(`${env.IG_USER_ID}/messages`, {
         recipient: { comment_id: v.id }, message: { text: dmText },
       }, env);

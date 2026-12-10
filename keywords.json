@@ -1,0 +1,18 @@
+{
+  "CUSTOMERS": {
+    "dm": "Hey {name}! Here's Sellbird, the free AI agent that finds you new customers 👉 https://github.com/ethanplusai/sellbird\n\nIt runs on the Claude or ChatGPT plan you already have. Open it in Claude Code and say \"set up Sellbird for me\".\n\nWant help setting it up for your business? Just reply here.\n— Hamza, Sanwar Technologies",
+    "youtube": "@{name} Here you go 👉 https://github.com/ethanplusai/sellbird  Open it in Claude Code and say \"set up Sellbird for me\". Need help setting it up? Message Sanwar Technologies on Instagram."
+  },
+  "BOT": {
+    "dm": "Hey {name}! Here's the free comment-to-DM bot 🤖\n\nhttps://github.com/Devmbm2/insta-comment-bot\n\nThe README walks you through setup step by step. Stuck anywhere? Just reply here.\n\n— Hamza, Sanwar Technologies",
+    "youtube": "@{name} Here's the free comment-to-DM bot 🤖 https://github.com/Devmbm2/insta-comment-bot  The README walks you through setup step by step."
+  },
+  "BOARD": {
+    "dm": "Hey {name}! Here's your free Daily Task Board 👉 https://github.com/Devmbm2/daily-task-board\n\nNo sign-up, no subscription. The guide inside shows you how to set it up in a few minutes.\n— Hamza, Sanwar Technologies",
+    "youtube": "@{name} Here's your free Daily Task Board 👉 https://github.com/Devmbm2/daily-task-board  No sign-up, no subscription."
+  },
+  "AUTOMATE|CONTENT|WORKFLOW|LINK": {
+    "dm": "Hey {name}! Thanks for commenting 🙌\n\nHere's the automation I talked about in the reel. Tell me a little about your business and I'll show you exactly how it would work for you.\n\n— Hamza, Sanwar Technologies",
+    "youtube": "@{name} Thanks for commenting! Send Sanwar Technologies a message on Instagram, tell me about your business, and I'll show you exactly how this would work for you."
+  }
+}

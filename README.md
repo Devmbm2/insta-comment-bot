@@ -9,6 +9,12 @@ Every 30 minutes GitHub Actions runs `bot.py`, which:
 
 A comment the account has already replied to is skipped, so nobody is messaged twice. Instagram only allows a private reply within 7 days of the comment.
 
+## Keywords and messages
+`keywords.json` holds every keyword and what gets sent: `dm` is the Instagram DM, `youtube` is the public reply under a YouTube comment (YouTube has no DMs). Keywords match whole words in any case, so "bot" fires but "both" does not. Several keywords can share one reply: `"AUTOMATE|CONTENT"`.
+
+## YouTube
+With `YT_CLIENT_ID`, `YT_CLIENT_SECRET` and `YT_REFRESH_TOKEN` set as secrets, each run also replies to keyword comments on your YouTube channel, once per comment.
+
 ## Setup
 Settings → Secrets and variables → Actions:
 - **Secrets**: `IG_ACCESS_TOKEN`, `IG_USER_ID`
