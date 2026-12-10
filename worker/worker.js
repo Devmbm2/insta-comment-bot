@@ -13,6 +13,12 @@
  */
 const API = "https://graph.facebook.com/v21.0";
 
+// Keyword-specific DMs. Any other keyword gets DEFAULT_DM (or the DM_TEXT variable).
+const KEYWORD_DMS = {
+  bot: "Hey {name}! Here's the free comment-to-DM bot 🤖\n\nhttps://github.com/Devmbm2/insta-comment-bot\n\nThe README walks you through setup step by step. Stuck anywhere? Just reply here.\n\n— Hamza, Sanwar Technologies",
+  board: "Hey {name}! Here's your free Daily Task Board 🎁\n\nhttps://devmbm2.github.io/daily-task-board/\n\nNo sign-up needed, it opens right in your browser. Questions? Just reply here.\n\n— Hamza, Sanwar Technologies",
+};
+
 const DEFAULT_DM =
   "Hey {name}! Thanks for commenting 🙌\n\nHere's the automation I talked about in the reel. " +
   "Tell me a little about your business and I'll show you exactly how it would work for you.\n\n— Hamza, Sanwar Technologies";
@@ -46,7 +52,7 @@ export default {
 };
 
 async function handle(body, env) {
-  const keywords = (env.KEYWORDS || "AUTOMATE,CONTENT,WORKFLOW,LINK")
+  const keywords = (env.KEYWORDS || "AUTOMATE,CONTENT,WORKFLOW,LINK,BOT,BOARD")
     .split(",").map(k => k.trim().toLowerCase()).filter(Boolean);
   for (const entry of body.entry || []) {
     for (const change of entry.changes || []) {
@@ -56,10 +62,11 @@ async function handle(body, env) {
       const from = v.from || {};
       if (!v.id || String(from.id) === String(env.IG_USER_ID)) continue; // ignore our own replies
       if (v.parent_id) continue;                                          // only top-level comments
-      if (!keywords.some(k => text.includes(k))) continue;
+      if (!keywords.some(k => new RegExp("\\b" + k + "\\b", "i").test(text))) continue;
 
       const name = from.username || "there";
-      const dmText = (env.DM_TEXT || DEFAULT_DM).replaceAll("{name}", name);
+      const hit = Object.keys(KEYWORD_DMS).find(k => new RegExp("\\b" + k + "\\b", "i").test(text));
+      const dmText = (hit ? KEYWORD_DMS[hit] : (env.DM_TEXT || DEFAULT_DM)).replaceAll("{name}", name);
       const dm = await post(`${env.IG_USER_ID}/messages`, {
         recipient: { comment_id: v.id }, message: { text: dmText },
       }, env);

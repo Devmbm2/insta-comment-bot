@@ -17,7 +17,12 @@ import json, os, sys, time, urllib.parse, urllib.request
 
 API = "https://graph.facebook.com/v21.0"
 TOKEN = os.environ["IG_ACCESS_TOKEN"]; ME = os.environ["IG_USER_ID"]
-KEYWORDS = [k.strip().lower() for k in os.environ.get("KEYWORDS", "AUTOMATE,CONTENT,WORKFLOW,LINK").split(",") if k.strip()]
+KEYWORDS = [k.strip().lower() for k in os.environ.get("KEYWORDS", "AUTOMATE,CONTENT,WORKFLOW,LINK,BOT,BOARD").split(",") if k.strip()]
+# Keyword-specific DMs; any other keyword gets DM_TEXT.
+KEYWORD_DMS = {
+    "bot": "Hey {name}! Here's the free comment-to-DM bot 🤖\n\nhttps://github.com/Devmbm2/insta-comment-bot\n\nThe README walks you through setup step by step. Stuck anywhere? Just reply here.\n\n— Hamza, Sanwar Technologies",
+    "board": "Hey {name}! Here's your free Daily Task Board 🎁\n\nhttps://devmbm2.github.io/daily-task-board/\n\nNo sign-up needed, it opens right in your browser. Questions? Just reply here.\n\n— Hamza, Sanwar Technologies",
+}
 DM_TEXT = os.environ.get("DM_TEXT") or ("Hey {name}! Thanks for commenting 🙌\n\nHere's the automation I talked about in the reel. "
     "Tell me a little about your business and I'll show you exactly how it would work for you.\n\n— Hamza, Sanwar Technologies")
 PUBLIC_REPLY = os.environ.get("PUBLIC_REPLY") or "Sent! Check your DMs 👀"
@@ -50,7 +55,7 @@ def main():
         comments = call("GET", f"{m['id']}/comments", fields="id,text,username,timestamp,replies{username}", limit=50).get("data", [])
         for c in comments:
             text = (c.get("text") or "").lower(); user = (c.get("username") or "")
-            if user.lower() == me or not any(k in text for k in KEYWORDS):
+            if user.lower() == me or not any(__import__("re").search(rf"\b{k}\b", text) for k in KEYWORDS):
                 continue
             ts = time.mktime(time.strptime(c["timestamp"][:19], "%Y-%m-%dT%H:%M:%S")) - time.timezone
             if now - ts > WINDOW:
@@ -61,7 +66,10 @@ def main():
             print(f"match @{user}: {c['text']!r} on {m['permalink']}")
             if DRY:
                 continue
-            dm = call("POST", f"{ME}/messages", recipient={"comment_id": c["id"]}, message={"text": DM_TEXT.format(name=user)})
+            import re
+            hit = next((k for k in KEYWORD_DMS if re.search(rf"\b{k}\b", text)), None)
+            body = (KEYWORD_DMS[hit] if hit else DM_TEXT).replace("{name}", user)
+            dm = call("POST", f"{ME}/messages", recipient={"comment_id": c["id"]}, message={"text": body})
             if "error" in dm:
                 print("  DM failed:", dm["error"].get("message")); continue
             rp = call("POST", f"{c['id']}/replies", message=PUBLIC_REPLY)
