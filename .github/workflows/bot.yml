@@ -1,7 +1,7 @@
 name: Comment to DM
 on:
   schedule:
-    - cron: "7,37 * * * *"   # every 30 minutes (fits the free private-repo allowance; GitHub may delay a few minutes)
+    - cron: "*/5 * * * *"   # every 5 minutes (free on a public repo; GitHub may delay a few minutes)
   workflow_dispatch: {}
 concurrency: { group: bot, cancel-in-progress: false }
 jobs:

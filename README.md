@@ -2,7 +2,7 @@
 
 A free, self-hosted version of ManyChat's "comment a keyword, get a DM" feature, for Sanwar Technologies.
 
-Every 30 minutes GitHub Actions runs `bot.py`, which:
+Every 5 minutes GitHub Actions runs `bot.py`, which:
 1. reads comments on the 10 most recent posts,
 2. finds comments containing a keyword (default `AUTOMATE, CONTENT, WORKFLOW, LINK`),
 3. sends the commenter a private DM (Instagram private reply) and replies publicly "Sent! Check your DMs 👀".
@@ -26,7 +26,7 @@ Test locally without sending anything: `DRY_RUN=1 IG_ACCESS_TOKEN=... IG_USER_ID
 
 ## Instant mode: webhook (worker/)
 `worker/worker.js` is a Cloudflare Worker (free plan). Instagram calls it the moment someone comments,
-and it sends the DM and public reply within seconds. The 30-minute GitHub run above stays on as a backup:
+and it sends the DM and public reply within seconds. The 5-minute GitHub run above stays on as a backup:
 it skips any comment the worker already answered.
 
 1. Cloudflare dashboard → Workers & Pages → Create → Worker → name it `insta-comment-bot` → Deploy → Edit code → paste `worker/worker.js` → Deploy.
