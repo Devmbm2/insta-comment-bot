@@ -18,5 +18,9 @@
   "AUTOMATE|CONTENT|WORKFLOW|LINK": {
     "dm": "Hey {name}! Thanks for commenting 🙌\n\nHere's the automation I talked about in the reel. Tell me a little about your business and I'll show you exactly how it would work for you.\n\n— Hamza, Sanwar Technologies",
     "youtube": "@{name} Thanks for commenting! Send Sanwar Technologies a message on Instagram, tell me about your business, and I'll show you exactly how this would work for you."
+  },
+  "REELS": {
+    "dm": "Hey {name}! Here's your free one-page guide: make animated reels for your business with Claude, no video editor 🎬\n\nhttps://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/ai-reels-setup-guide.pdf\n\nWant us to set it up for you? Just reply here.\n— Hamza, Sanwar Technologies",
+    "youtube": "@{name} Here's the free reel setup guide 👉 https://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/ai-reels-setup-guide.pdf  Want it set up for you? Message Sanwar Technologies on Instagram."
   }
 }
