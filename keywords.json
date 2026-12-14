@@ -30,5 +30,9 @@
   "CONNECT": {
     "dm": "Hey {name}! Here's your free one-page guide to connect Claude to Gmail, Calendar, Drive and your CRM 🔌\n\nhttps://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/connect-claude-setup-guide.pdf\n\nWant us to set it up for you? Just reply here.\n— Hamza, Sanwar Technologies",
     "youtube": "@{name} Here's the free connector setup guide 👉 https://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/connect-claude-setup-guide.pdf  Want it set up for you? Message Sanwar Technologies on Instagram."
+  },
+  "WAN": {
+    "dm": "Hey {name}! Here's your free setup guide: AI video with Wan 2.2 + Claude, no monthly fee 🎬\n\nhttps://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/wan-claude-video-setup.pdf\n\nWant us to set it up for you? Just reply here.\n— Hamza, Sanwar Technologies",
+    "youtube": "@{name} Here's the free Wan 2.2 + Claude setup guide 👉 https://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/wan-claude-video-setup.pdf  Want it set up for you? Message Sanwar Technologies on Instagram."
   }
 }
