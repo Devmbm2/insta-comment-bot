@@ -1,80 +1,213 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
+/Producer (pypdf)
+/Title (The Business Council prompt \055 Sanwar Technologies)
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Type /Catalog
+/Pages 2 0 R
 >>
 endobj
 4 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
 >>
 endobj
 5 0 obj
 <<
-/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Length 3730
 >>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.054902 .086275 .129412 rg
+n 0 0 595.2756 841.8898 re f*
+1 1 1 rg
+BT /F2 26 Tf 31.2 TL ET
+BT 1 0 0 1 50 761.8898 Tm (The Business Council prompt) Tj T* ET
+.368627 .709804 .968627 rg
+BT /F3 15 Tf 18 TL ET
+BT 1 0 0 1 50 737.8898 Tm (Stop Claude agreeing with you. Make 5 advisors argue, then vote.) Tj T* ET
+.117647 .172549 .227451 rg
+n
+54 341.8898 m
+541.2756 341.8898 l
+549.0148 341.8898 555.2756 348.1506 555.2756 355.8898 c
+555.2756 697.8898 l
+555.2756 705.629 549.0148 711.8898 541.2756 711.8898 c
+54 711.8898 l
+46.2608 711.8898 40 705.629 40 697.8898 c
+40 355.8898 l
+40 348.1506 46.2608 341.8898 54 341.8898 c
+h
+f*
+1 1 1 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 60 689.8898 Tm (Copy and paste this into Claude:) Tj T* ET
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 60 665.8898 Tm (Act as my business council of 5 advisors:) Tj T* ET
+BT 1 0 0 1 60 650.8898 Tm (1. Accountant: costs, margins, cash flow.) Tj T* ET
+BT 1 0 0 1 60 635.8898 Tm (2. Marketer: positioning, messaging, demand.) Tj T* ET
+BT 1 0 0 1 60 620.8898 Tm (3. Customer: my typical customer. What would make you buy, stay or leave?) Tj T* ET
+BT 1 0 0 1 60 605.8898 Tm (4. Competitor: my strongest local competitor. How would you react and steal my clients?) Tj T* ET
+BT 1 0 0 1 60 590.8898 Tm (5. Skeptic: find every weak spot and hidden assumption.) Tj T* ET
+BT 1 0 0 1 60 575.8898 Tm  T* ET
+BT 1 0 0 1 60 560.8898 Tm (My business: [what you sell, to whom, where, rough prices].) Tj T* ET
+BT 1 0 0 1 60 545.8898 Tm (My idea: [the decision you are thinking about].) Tj T* ET
+BT 1 0 0 1 60 530.8898 Tm  T* ET
+BT 1 0 0 1 60 515.8898 Tm (Round 1: each advisor gives their honest view in 3 to 5 sentences. Disagree with me and) Tj T* ET
+BT 1 0 0 1 60 500.8898 Tm (with each other.) Tj T* ET
+BT 1 0 0 1 60 485.8898 Tm (Round 2: each advisor responds to the others.) Tj T* ET
+BT 1 0 0 1 60 470.8898 Tm (Then vote, and give me ONE decision, the top 3 risks, and the first step I should take this) Tj T* ET
+BT 1 0 0 1 60 455.8898 Tm (week.) Tj T* ET
+BT 1 0 0 1 60 440.8898 Tm (Do not just agree with me. If the idea is bad, say so.) Tj T* ET
+.368627 .709804 .968627 rg
+BT /F2 14 Tf 16.8 TL ET
+BT 1 0 0 1 50 301.8898 Tm (Good ideas to test) Tj T* ET
+.662745 .713725 .764706 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 50 283.8898 Tm (Raising prices, hiring your first staff member, opening a second location, a new service, a big) Tj T* ET
+BT 1 0 0 1 50 268.8898 Tm (marketing spend.) Tj T* ET
+.368627 .709804 .968627 rg
+BT /F2 14 Tf 16.8 TL ET
+BT 1 0 0 1 50 234.8898 Tm (Add real numbers) Tj T* ET
+.662745 .713725 .764706 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 50 216.8898 Tm (Paste last month's revenue, costs or reviews. The council gets much sharper with real data.) Tj T* ET
+.368627 .709804 .968627 rg
+BT /F2 14 Tf 16.8 TL ET
+BT 1 0 0 1 50 182.8898 Tm (Ask for a re-vote) Tj T* ET
+.662745 .713725 .764706 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 50 164.8898 Tm (If you change the idea, say: 'Here is version 2. Debate and vote again.') Tj T* ET
+.662745 .713725 .764706 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 50 110 Tm (The council gives you perspectives, not professional financial or legal advice. Check big decisions with your accountant.) Tj T* ET
+.368627 .709804 .968627 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 50 45 Tm (Want AI tools set up for your business? Message Sanwar Technologies on Instagram: @sanwartechnologies) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.054902 0.086275 0.129412 rg
+n
+0 30 595.2756 35 re
+f*
+0.368627 0.709804 0.968627 rg
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 50 45 Tm
+(Want AI tools set up for your business\077 DM \100sanwartechnologies on Instagram) Tj
+T*
+ET
+Q
+
+endstream
 endobj
 6 0 obj
 <<
-/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/Author (anonymous) /CreationDate (D:20261215060631+05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261215060631+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (The Business Council prompt - Sanwar Technologies) /Trapped /False
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Count 1 /Kids [ 5 0 R ] /Type /Pages
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1620
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
-stream
-Gatm:bDt=8']&X:c7WtlZD&U:[PqnUl!o7@/K+^o"C5uBCPf;a$7'3#Ip\:dBbJ`+5m%4t7?R>7q`:&`#nlb&?1l"&21GIWK;Vgi^iPfOrB#I7cWDC^AWhWkM]s_V(f-JY:LT`\NebSOYd>)J(--#c`GtuPfY!_oKTBt^d;k,O#aR9ldZ`cOlOuC985L)"e*A(4X]rZ3d4%f8iQdCn;B5sWqS@ZBod?hJ7VZ'<3.[@:EfoEjbN&131BSH@S&K6_XLoakpL_3H-c_Yu)bZuKK>$h-%VB6r-as3Z=mqS2ej8#%UcEfq)EZu99keTR(3p5+b>dOqYV[qQ&OW7),"Hg:;a1pU5K<,sf$-UsA-pQuf/4_iH.RXfOVEuo+c^oLfk%9fQ5<cg[5&>q8=-h'0DX;rRDNO3$7%9#h(13]=sT:VH#g0V-WdfmQ7#a#?$n[H523UD1l4RWCM,R5L1`5dJe_XiY=MJ@QIkcbRGe.FCCJX:Jo?p,db^Kl\sfGX>j/F(2rGRso@j8!\,s=G4JY>o^r*]8X&E;mc(m*Y6^jGWajhADG[1IT?>@5AAXmsco[5Wi]/_A*>&67+B2>#?-LB/WTls)#ljAAbat'6PDW^0)3SD?c2>'l!cWEjg">beEd<X1GMu<\U0W7TeW(r6Z+'Rp62e,pa&)D4Z,9FkB*6u_0N($6W8$AM=9-t/0%!SQja=D1hJBhAo)fd!jM85J0%)85/#s!N>Os)isL@Z\&E4G0IC%%Vt(X%Z=K&QZo#-Y$A2G2So*SCPg,e%`F3SJ@N?'C"bDX<,ihPUH)b,]0a2\ZqtGLr!]iT!*i20e5]lfR[@qptC\ls$bPLG`Sj@^)jVpWkW(Eq'E#eKe5kkZ^AJQ#b%2#U4-P'tk&k-QgRrT/2o^s5=`cT`/dt?%]=GZ>._QJO]%J"kcijXjJ<*4%4KEN@[%>i(/4C'fh#Xb!daCl>TNB%o9N)-8CJb,-^Shfr'8@(LL!65GN&:%7\r%cjKl5(>UbnbN.%n3t@'l/>D'OE9,>0I_I'O:(`0LPJJ`XFiUUmEMKW,TrJ@Q_mQc/IH\)3Dbh#X';+tdgLn%Y'<Z6_[.3oJ3fcdNB=Qhe5,!q.*$/WRLQ_s&_nKS$Vr2ibgk+@RaB::/"8ln-*>+?p-hh<H(I]1@?mX.A2#J,7R1pI9W:/`An$g-]75d`N<%dgYZ*WS+PmrcZ1YPJ;jCX%9q?O<IR"9AG)*"XTY+nP`Qq[l]HT8;m<J@g?5rH+b&4dLn.u?G^GVJFfHE>Wr41&^f:PN"X#M&16a5E!T`dnREc;9#0H/)!Sd2VK-(ClaSUr2RK:-HN2$R4LG_S,D#<ZCT>rE-IHXgA2`@l[$8[Ij$ZL5.G18U0#+)e1%"l%dWuh_m[2R&&_j'8<r2V/GMFA?iaIGju_U$4XHh)`9]gGY8Rq7k'D.!ng,@fo*&,R"6WIi9cF^%rY6fn4PC.C^6[:=Z91=_nnP$`F-rF>bEIV0Ku>9PjFDHJ4=]Z7k8&YCT6$BB"07]]3MQljQ/;lQ$MJh=Pn9K(X\Q[;L?'jLGu)OE9&_`0uXb%4FUYr?+_a$hFkPK(2KpRD*$,oE\JF+g3M@Rfrsn/Md-*ia+QB`rrOI:PlU~>endstream
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
 endobj
 xref
-0 10
+0 11
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000446 00000 n 
-0000000649 00000 n 
-0000000717 00000 n 
-0000001019 00000 n 
-0000001078 00000 n 
+0000000015 00000 n 
+0000000116 00000 n 
+0000000175 00000 n 
+0000000224 00000 n 
+0000000490 00000 n 
+0000004272 00000 n 
+0000004379 00000 n 
+0000004486 00000 n 
+0000004598 00000 n 
+0000004710 00000 n 
 trailer
 <<
-/ID 
-[<fa47f4fba95bd46ce7e75696a742f510><fa47f4fba95bd46ce7e75696a742f510>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 7 0 R
-/Root 6 0 R
-/Size 10
+/Size 11
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-2789
+4826
 %%EOF
