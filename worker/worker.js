@@ -49,7 +49,45 @@ export default {
     ctx.waitUntil(handle(body, env));
     return new Response("EVENT_RECEIVED", { status: 200 });
   },
+
+  // 3) Every 5 minutes (Cloudflare Cron Trigger): reply to YouTube comments that contain a keyword.
+  //    YouTube has no comment webhook, and GitHub's scheduled runs were delayed by hours.
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(youtube(env));
+  },
 };
+
+async function youtube(env) {
+  if (!env.YT_REFRESH_TOKEN || !env.YT_CLIENT_ID || !env.YT_CLIENT_SECRET) { console.log("youtube: secrets missing"); return; }
+  const tok = await (await fetch("https://oauth2.googleapis.com/token", {
+    method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ client_id: env.YT_CLIENT_ID, client_secret: env.YT_CLIENT_SECRET, refresh_token: env.YT_REFRESH_TOKEN, grant_type: "refresh_token" }),
+  })).json();
+  if (!tok.access_token) { console.log("youtube: token refresh failed", JSON.stringify(tok)); return; }
+  const H = { Authorization: "Bearer " + tok.access_token };
+  const get = async (path, q) => (await fetch("https://www.googleapis.com/youtube/v3/" + path + "?" + new URLSearchParams(q), { headers: H })).json();
+  const me = (await get("channels", { part: "id", mine: "true" })).items?.[0]?.id;
+  if (!me) { console.log("youtube: no channel"); return; }
+  const threads = (await get("commentThreads", { part: "snippet,replies", allThreadsRelatedToChannelId: me, maxResults: "50", order: "time" })).items || [];
+  let sent = 0;
+  for (const th of threads) {
+    const top = th.snippet.topLevelComment, sn = top.snippet;
+    if (sn.authorChannelId?.value === me) continue;
+    const rule = ruleFor(sn.textOriginal);
+    if (!rule || !rule.youtube) continue;
+    let replies = th.replies?.comments || [];
+    if ((th.snippet.totalReplyCount || 0) > replies.length) replies = (await get("comments", { part: "snippet", parentId: top.id, maxResults: "100" })).items || [];
+    if (replies.some(r => r.snippet.authorChannelId?.value === me)) continue;
+    const name = (sn.authorDisplayName || "").replace(/^@/, "");
+    const r = await (await fetch("https://www.googleapis.com/youtube/v3/comments?part=snippet", {
+      method: "POST", headers: { ...H, "Content-Type": "application/json" },
+      body: JSON.stringify({ snippet: { parentId: top.id, textOriginal: rule.youtube.replaceAll("{name}", name) } }),
+    })).json();
+    console.log(r.error ? "youtube reply failed " + top.id + " " + r.error.message : "youtube replied to @" + name);
+    if (!r.error) sent++;
+  }
+  console.log(`youtube: ${sent} replied, ${threads.length} threads checked`);
+}
 
 async function handle(body, env) {
   for (const entry of body.entry || []) {

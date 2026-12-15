@@ -6,5 +6,8 @@ workers_dev = true
 [vars]
 IG_USER_ID = "17841455588903425"
 
+[triggers]
+crons = ["*/5 * * * *"]
+
 [observability]
 enabled = true
