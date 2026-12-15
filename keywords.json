@@ -38,5 +38,9 @@
   "COUNCIL": {
     "dm": "Hey {name}! Here's the exact Business Council prompt: 5 advisors argue about your idea, then vote 🏛️\n\nhttps://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/business-council-prompt.pdf\n\nWant AI tools set up for your business? Just reply here.\n— Hamza, Sanwar Technologies",
     "youtube": "@{name} Here's the exact Business Council prompt 👉 https://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/business-council-prompt.pdf  Want it set up for your business? Message Sanwar Technologies on Instagram."
+  },
+  "REPO": {
+    "dm": "Hey {name}! Here's the free repo with 100+ AI apps (full code for every project) 🤖\n\nhttps://github.com/Shubhamsaboo/awesome-llm-apps\n\nMy pick: advanced_ai_agents → multi_agent_apps → agent_teams → ai_legal_agent_team.\nWant one set up for your business? Just reply here.\n— Hamza, Sanwar Technologies",
+    "youtube": "@{name} Here's the repo 👉 https://github.com/Shubhamsaboo/awesome-llm-apps  Want one of these set up for your business? Message Sanwar Technologies on Instagram."
   }
 }
