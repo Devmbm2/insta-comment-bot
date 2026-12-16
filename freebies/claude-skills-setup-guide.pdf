@@ -1,80 +1,258 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
+/Producer (pypdf)
+/Title (5 Claude skills for your business \055 Sanwar Technologies)
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Type /Catalog
+/Pages 2 0 R
 >>
 endobj
 4 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
 >>
 endobj
 5 0 obj
 <<
-/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Length 4869
 >>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.956863 .94902 .933333 rg
+n 0 0 595.2756 841.8898 re f*
+.066667 .066667 .066667 rg
+BT /F2 26 Tf 31.2 TL ET
+BT 1 0 0 1 50 761.8898 Tm (5 Claude skills for your business) Tj T* ET
+1 .290196 .109804 rg
+BT /F3 15 Tf 18 TL ET
+BT 1 0 0 1 50 737.8898 Tm (Free, made by Anthropic. Setup guide + one prompt to try for each.) Tj T* ET
+.333333 .333333 .333333 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 50 709.8898 Tm (Turn them on: Claude \(paid plan\) > Settings > Capabilities > Skills. Source: github.com/anthropics/skills) Tj T* ET
+1 .290196 .109804 rg
+n
+84 667.8898 m
+84 676.7263 76.83656 683.8898 68 683.8898 c
+59.16344 683.8898 52 676.7263 52 667.8898 c
+52 659.0532 59.16344 651.8898 68 651.8898 c
+76.83656 651.8898 84 659.0532 84 667.8898 c
+f*
+1 1 1 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 63.83 662.8898 Tm (1) Tj T* ET
+.066667 .066667 .066667 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 98 661.8898 Tm (Excel \(xlsx\)) Tj T* ET
+.333333 .333333 .333333 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 98 641.8898 Tm (Try: 'Make me a job tracker for my plumbing business: job, client, quote, paid, date.) Tj T* ET
+BT 1 0 0 1 98 625.8898 Tm (Add totals and a chart of unpaid jobs.') Tj T* ET
+1 .290196 .109804 rg
+n
+84 595.8898 m
+84 604.7263 76.83656 611.8898 68 611.8898 c
+59.16344 611.8898 52 604.7263 52 595.8898 c
+52 587.0532 59.16344 579.8898 68 579.8898 c
+76.83656 579.8898 84 587.0532 84 595.8898 c
+f*
+1 1 1 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 63.83 590.8898 Tm (2) Tj T* ET
+.066667 .066667 .066667 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 98 589.8898 Tm (PowerPoint \(pptx\)) Tj T* ET
+.333333 .333333 .333333 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 98 569.8898 Tm (Try: 'Turn these notes into a 6-slide proposal for the Smith kitchen: scope, timeline,) Tj T* ET
+BT 1 0 0 1 98 553.8898 Tm (price, why us, next steps.') Tj T* ET
+1 .290196 .109804 rg
+n
+84 523.8898 m
+84 532.7263 76.83656 539.8898 68 539.8898 c
+59.16344 539.8898 52 532.7263 52 523.8898 c
+52 515.0532 59.16344 507.8898 68 507.8898 c
+76.83656 507.8898 84 515.0532 84 523.8898 c
+f*
+1 1 1 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 63.83 518.8898 Tm (3) Tj T* ET
+.066667 .066667 .066667 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 98 517.8898 Tm (PDF) Tj T* ET
+.333333 .333333 .333333 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 98 497.8898 Tm (Try: 'Fill in this council form with my business details' or 'Merge these 3 invoices into) Tj T* ET
+BT 1 0 0 1 98 481.8898 Tm (one PDF and give me the total.') Tj T* ET
+1 .290196 .109804 rg
+n
+84 451.8898 m
+84 460.7263 76.83656 467.8898 68 467.8898 c
+59.16344 467.8898 52 460.7263 52 451.8898 c
+52 443.0532 59.16344 435.8898 68 435.8898 c
+76.83656 435.8898 84 443.0532 84 451.8898 c
+f*
+1 1 1 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 63.83 446.8898 Tm (4) Tj T* ET
+.066667 .066667 .066667 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 98 445.8898 Tm (Brand guidelines) Tj T* ET
+.333333 .333333 .333333 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 98 425.8898 Tm (Make your own copy with your colours, fonts and logo rules. Then every quote, deck) Tj T* ET
+BT 1 0 0 1 98 409.8898 Tm (and flyer Claude makes looks like your brand.) Tj T* ET
+1 .290196 .109804 rg
+n
+84 379.8898 m
+84 388.7263 76.83656 395.8898 68 395.8898 c
+59.16344 395.8898 52 388.7263 52 379.8898 c
+52 371.0532 59.16344 363.8898 68 363.8898 c
+76.83656 363.8898 84 371.0532 84 379.8898 c
+f*
+1 1 1 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 63.83 374.8898 Tm (5) Tj T* ET
+.066667 .066667 .066667 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 98 373.8898 Tm (Skill creator) Tj T* ET
+.333333 .333333 .333333 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 98 353.8898 Tm (Try: 'Help me make a skill for how I write quotes.' Explain it once \(greeting, pricing,) Tj T* ET
+BT 1 0 0 1 98 337.8898 Tm (GST, validity\) and reuse it every time.) Tj T* ET
+.066667 .066667 .066667 rg
+n
+84 307.8898 m
+84 316.7263 76.83656 323.8898 68 323.8898 c
+59.16344 323.8898 52 316.7263 52 307.8898 c
+52 299.0532 59.16344 291.8898 68 291.8898 c
+76.83656 291.8898 84 299.0532 84 307.8898 c
+f*
+1 1 1 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 65.5025 302.8898 Tm (!) Tj T* ET
+.066667 .066667 .066667 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 98 301.8898 Tm (Tip) Tj T* ET
+.333333 .333333 .333333 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 98 281.8898 Tm (Skills load automatically when they are relevant. You can also say 'use the xlsx skill') Tj T* ET
+BT 1 0 0 1 98 265.8898 Tm (to be sure.) Tj T* ET
+1 .290196 .109804 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 50 45 Tm (Want this set up for you? DM @sanwartechnologies on Instagram) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.956863 0.94902 0.933333 rg
+n
+40 701.8898 515.2756 20 re
+f*
+0.333333 0.333333 0.333333 rg
+BT
+/F1-0 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 50 709.8898 Tm
+(Turn on Skills in Claude\047s settings \050paid plans\051\056 Source\072 github\056com\057anthropics\057skills) Tj
+T*
+ET
+Q
+
+endstream
 endobj
 6 0 obj
 <<
-/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/Author (anonymous) /CreationDate (D:20261216060811+05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261216060811+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (5 Claude skills for your business - Sanwar Technologies) /Trapped /False
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Count 1 /Kids [ 5 0 R ] /Type /Pages
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1691
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
-stream
-Gatn'hf%7-&BE],=+'b,VXmbY'P/^(h:f9i$EQLC(`3J<KpEUG%7P"W(!$@Q5hV;+V+.f,%Ubn]\K<k\ElW6Q(bq3A]rHXE9>%l3OJH"8,KZYgbJ3Ol3K$Lu(HFc\An@JV.Z&YkChB]RV'V,L"jKnT8Q6C8!Q/pWFr&&BT'$JT5L!fkKh@Ki4qpS_oGHlRnsE2S)InmOr@MftU%hp!G0OG;KTm8Hg0h*gK2l]@imqFFq$kNVhG&SM/`WYN&LDF"`7Y]c+JIWY(#P'C(1Y9u_tb90>B?n>pn6EnkXJM`DRjO%Cg+++p_d7T1e-)VK@=dOhke=q[>fd&,''X9oWq=E6'=Wke4=[*\[WWC>II#;D0ZSmY56T%]kNj9UQJ7+?/iOne-WOfG`U`b_cB)2-b-q(m>;b><k"sc=4defD-'T2lZ]GF;>]cXl5paAc&)pTI]Qf1>qPV\Olce)4=WlsF6!Kbr&uc'\XLo$8og)+UQ24H[?l6Te]_CJ15[MP1"t#co\7R>ClI-7Hrdq'Qu=joIlg<]Imu+f6^!Y3+NX.rHk]0IR"*3TC"N>26K13o<F"POc',M1GF)rQaTot?5YJGu_SoUM^eo/,I+'T*_l<rZ3gT(p)VN[lTf0f<gQhf>3@ZJfEc_05C<,N,ps$'UNecss6Dno6rF*BoduI!-VUf.R[`g_pHaKe_q3t^Dki,#:qE>T9(hZbMP5pjnH&c:9o:Yd-1`cO<#h!0:6'*_A_=&KO#S&nf@rECMq^M__)38?&c\EVpJhD,>GMLteTq(R'NB94W1bYaHp79HK..+Nu:elWds2@UfE>tYlD40b;FBad[>.?.*KWDOd?,9RQiH$tUF"%fqT*19S1<+3jW;%@Em2iC#6h)N/lZi#1peha?7nGamO-0JU;Ef_Od!<QUCG2S2KJ0#tpu99V2dSV%YLiTOHL!9Bf>3dfA*M&PiCeduHh6Lu]Wbu/@LCktO:oG%-7gY&W_.A@e_#/GlM]*!Yi^rPBeQ+g0"uA4iC?KHKR2.B3hgq`\#]j]Y!4f!I(JaWhF9VNS_(d728^4cQh@\e@kPsb$$065ZB5<3ZtF$ud<)bhni0/<<CS=ZAV?(m$%9hKT^u=ZemZ:r@P5jpZ$b7#R*2dC*dom$"7\lCh`U7n!=VJ*2fH;AXPPC*]%J0mlVs.8\i"YkH`c(32G1[10WjCo_K*g7p`h`pIe'Xeol-A4nDre]h9.r?rMd&6&)9KdrEpd;T@D"b,'jiVU`XOrLSQ=F*0P@'K`o<#k@r;jFL:c43)$rbAATM3a"ug"#945b0#qM\0_"rH%`on&[Z^6%8/B$$lH\Rk$ti>)o0Q!bZ$5D`Ira6;#38>U4)A$TGhqX*^0kT,is3qIFFhb6NFY@A3+u=fX^bj#pP[$2IZ/U3,`3l&Yl;.<cLJuO=:;UQ]Bh41]X?Pl52bhKGkA9c+'=K>4bP*04bTU31[4KoAC,V]P&V!UEO^e"j`D#)bOKO3a8q3OY/j)u0]2oR,)p9+;NNlj7".0ANH)HNLuu>YVVrpcm%TT1Xhe2=CZ\%(UtfJCgRR$h4db1^>k1C^>_ITKMi&r;Bf.Hrj2*V4a/@g[%fBY'6nll<0'kDq*4@a&LV9iD>B7Bamsf&6dE_4<9Y&'?_K(F?l+aFs'q`5"2p9^2)98e[dSb#]:9G>G.-oO*YWBi.Zi:"3dkoJ~>endstream
 endobj
 xref
 0 10
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000446 00000 n 
-0000000649 00000 n 
-0000000717 00000 n 
-0000001025 00000 n 
-0000001084 00000 n 
+0000000015 00000 n 
+0000000122 00000 n 
+0000000181 00000 n 
+0000000230 00000 n 
+0000000483 00000 n 
+0000005404 00000 n 
+0000005511 00000 n 
+0000005618 00000 n 
+0000005730 00000 n 
 trailer
 <<
-/ID 
-[<60358197684031762ee6c609232822f3><60358197684031762ee6c609232822f3>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 7 0 R
-/Root 6 0 R
 /Size 10
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-2866
+5845
 %%EOF
