@@ -28,8 +28,9 @@ endobj
 /F1 6 0 R
 /F1-0 7 0 R
 /F1-1 8 0 R
-/F2 9 0 R
-/F3 10 0 R
+/F1-2 9 0 R
+/F2 10 0 R
+/F3 11 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -43,9 +44,10 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 5014
+/Length 5363
 >>
 stream
+q
 q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -215,6 +217,32 @@ n
 f*
 Q
 
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-2 12 Tf
+14.4 TL
+ET
+0.956863 0.94902 0.933333 rg
+n
+0 701.8898 595.2756 20 re
+f*
+0.333333 0.333333 0.333333 rg
+BT
+/F1-2 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 50 709.8898 Tm
+(Turn on Skills in Claude\047s settings \050paid plans\051\056 Source\072 github\056com\057anthropics\057skills) Tj
+T*
+ET
+Q
+
 endstream
 endobj
 6 0 obj
@@ -246,6 +274,15 @@ endobj
 endobj
 9 0 obj
 <<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
 /Name /F2
@@ -253,7 +290,7 @@ endobj
 /Type /Font
 >>
 endobj
-10 0 obj
+11 0 obj
 <<
 /BaseFont /Helvetica-Oblique
 /Encoding /WinAnsiEncoding
@@ -263,24 +300,25 @@ endobj
 >>
 endobj
 xref
-0 11
+0 12
 0000000000 65535 f 
 0000000015 00000 n 
 0000000122 00000 n 
 0000000181 00000 n 
 0000000230 00000 n 
-0000000496 00000 n 
-0000005562 00000 n 
-0000005669 00000 n 
-0000005776 00000 n 
-0000005883 00000 n 
-0000005995 00000 n 
+0000000509 00000 n 
+0000005924 00000 n 
+0000006031 00000 n 
+0000006138 00000 n 
+0000006245 00000 n 
+0000006352 00000 n 
+0000006465 00000 n 
 trailer
 <<
-/Size 11
+/Size 12
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-6111
+6581
 %%EOF
