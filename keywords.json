@@ -46,5 +46,9 @@
   "SKILLS": {
     "dm": "Hey {name}! Here's your setup guide for the 5 Claude skills, with a prompt to try for each 🛠️\n\nhttps://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/claude-skills-setup-guide.pdf\n\nWant them set up for your business? Just reply here.\n— Hamza, Sanwar Technologies",
     "youtube": "@{name} Here's the setup guide for the 5 Claude skills 👉 https://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/claude-skills-setup-guide.pdf  Want them set up for your business? Message Sanwar Technologies on Instagram."
+  },
+  "HANDOFF": {
+    "dm": "Hey {name}! Here's the Handoff Checklist: the repeat jobs to hand off, and the decisions to keep ✅\n\nhttps://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/handoff-checklist.pdf\n\nWant the handoff set up for you? Just reply here.\n— Hamza, Sanwar Technologies",
+    "youtube": "@{name} Here's the Handoff Checklist 👉 https://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/handoff-checklist.pdf  Want it set up for you? Message Sanwar Technologies on Instagram."
   }
 }
