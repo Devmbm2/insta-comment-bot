@@ -50,5 +50,9 @@
   "HANDOFF": {
     "dm": "Hey {name}! Here's the Handoff Checklist: the repeat jobs to hand off, and the decisions to keep ✅\n\nhttps://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/handoff-checklist.pdf\n\nWant the handoff set up for you? Just reply here.\n— Hamza, Sanwar Technologies",
     "youtube": "@{name} Here's the Handoff Checklist 👉 https://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/handoff-checklist.pdf  Want it set up for you? Message Sanwar Technologies on Instagram."
+  },
+  "PLUGINS|PLUGIN": {
+    "dm": "Hey {name}! Here's your free guide: 20 free plugins that make Claude Code 10x better, with every install command 🔌\n\nhttps://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/claude-code-free-plugins-guide.pdf\n\nWant us to set Claude Code up for your team? Just reply here.\n— Hamza, Sanwar Technologies",
+    "youtube": "@{name} Here's the free guide with all 20 plugins 👉 https://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/claude-code-free-plugins-guide.pdf  Want it set up for your team? Message Sanwar Technologies on Instagram."
   }
 }
