@@ -58,5 +58,9 @@
   "SYSTEM|SYSTEMS": {
     "dm": "Hey {name}! Here's your free checklist: from 10 spreadsheets to one system 📊\n\nhttps://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/spreadsheets-to-one-system-checklist.pdf\n\nWant us to build your one system (CRM + automations)? Just reply here.\n— Hamza, Sanwar Technologies",
     "youtube": "@{name} Here's the free checklist 👉 https://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/spreadsheets-to-one-system-checklist.pdf  Want your one system built? Message Sanwar Technologies on Instagram."
+  },
+  "REPORT|REPORTS": {
+    "dm": "Hey {name}! Thanks for commenting REPORT 📊\n\nOur AI competitor analysis researches your top 3 competitors' prices, services, reviews and ads from public data, shows where you win, and gives you a 90-day action plan.\n\nReply here with your business name and your top 3 competitors, and we'll set it up for you.\n— Hamza, Sanwar Technologies",
+    "youtube": "@{name} Thanks! Message Sanwar Technologies on Instagram with your business name and top 3 competitors, and we'll set up your AI competitor analysis."
   }
 }
