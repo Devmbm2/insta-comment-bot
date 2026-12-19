@@ -62,5 +62,9 @@
   "REPORT|REPORTS": {
     "dm": "Hey {name}! Thanks for commenting REPORT 📊\n\nOur AI competitor analysis researches your top 3 competitors' prices, services, reviews and ads from public data, shows where you win, and gives you a 90-day action plan.\n\nReply here with your business name and your top 3 competitors, and we'll set it up for you.\n— Hamza, Sanwar Technologies",
     "youtube": "@{name} Thanks! Message Sanwar Technologies on Instagram with your business name and top 3 competitors, and we'll set up your AI competitor analysis."
+  },
+  "BOOKS|BOOK": {
+    "dm": "Hey {name}! Here are your free prompts: 7 of the best marketing books, ready to paste into Claude 📚\n\nhttps://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/7-marketing-books-claude-prompts.pdf\n\nWant us to build these into your marketing? Just reply here.\n— Hamza, Sanwar Technologies",
+    "youtube": "@{name} Here are the 7 prompts 👉 https://github.com/Devmbm2/insta-comment-bot/blob/main/freebies/7-marketing-books-claude-prompts.pdf  Want them built into your marketing? Message Sanwar Technologies on Instagram."
   }
 }
