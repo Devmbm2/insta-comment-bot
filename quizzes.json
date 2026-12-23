@@ -1,0 +1,15 @@
+{
+  "_about": "Guess-the-answer reels. Key = Instagram media id or yt:<YouTube video id>. The bot reads the first number 1-3 in a top-level comment and replies publicly.",
+  "18122094977323646": {
+    "title": "Find the lady (AI agent dealer)",
+    "answer": "2",
+    "right": "@{name} Correct! 🎯 You found the queen. Sharp eyes, you beat the AI dealer 👑",
+    "wrong": "@{name} Not this time 😅 The AI dealer fooled you. Watch it again and keep your eyes on the queen 👀"
+  },
+  "yt:JL99liBSGKs": {
+    "title": "Find the lady (AI agent dealer)",
+    "answer": "2",
+    "right": "@{name} Correct! 🎯 You found the queen. Sharp eyes, you beat the AI dealer 👑",
+    "wrong": "@{name} Not this time 😅 The AI dealer fooled you. Watch it again and keep your eyes on the queen 👀"
+  }
+}

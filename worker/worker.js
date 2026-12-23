@@ -12,6 +12,7 @@
  *   KEYWORDS, DM_TEXT, PUBLIC_REPLY (optional vars)
  */
 import RULES from "../keywords.json";
+import QUIZ from "../quizzes.json";
 const API = "https://graph.facebook.com/v21.0";
 
 function ruleFor(text) {
@@ -22,6 +23,15 @@ function ruleFor(text) {
 }
 
 // Keywords and the DM for each live in ../keywords.json (shared with bot.py).
+
+// Guess reels (../quizzes.json): reply "right" or "wrong" to a comment that names a number.
+function quizReply(key, text, name) {
+  const q = QUIZ[key];
+  if (!q || typeof q !== "object" || !q.answer) return null;
+  const m = String(text || "").match(/(?<!\d)([1-9])(?!\d)/);
+  if (!m) return null;
+  return (m[1] === String(q.answer) ? q.right : q.wrong).replaceAll("{name}", name);
+}
 
 export default {
   async fetch(request, env, ctx) {
@@ -73,15 +83,17 @@ async function youtube(env) {
   for (const th of threads) {
     const top = th.snippet.topLevelComment, sn = top.snippet;
     if (sn.authorChannelId?.value === me) continue;
+    const name0 = (sn.authorDisplayName || "").replace(/^@/, "");
+    const qr = quizReply("yt:" + (th.snippet.videoId || sn.videoId || ""), sn.textOriginal, name0);
     const rule = ruleFor(sn.textOriginal);
-    if (!rule || !rule.youtube) continue;
+    if (!qr && (!rule || !rule.youtube)) continue;
     let replies = th.replies?.comments || [];
     if ((th.snippet.totalReplyCount || 0) > replies.length) replies = (await get("comments", { part: "snippet", parentId: top.id, maxResults: "100" })).items || [];
     if (replies.some(r => r.snippet.authorChannelId?.value === me)) continue;
     const name = (sn.authorDisplayName || "").replace(/^@/, "");
     const r = await (await fetch("https://www.googleapis.com/youtube/v3/comments?part=snippet", {
       method: "POST", headers: { ...H, "Content-Type": "application/json" },
-      body: JSON.stringify({ snippet: { parentId: top.id, textOriginal: rule.youtube.replaceAll("{name}", name) } }),
+      body: JSON.stringify({ snippet: { parentId: top.id, textOriginal: qr || rule.youtube.replaceAll("{name}", name) } }),
     })).json();
     console.log(r.error ? "youtube reply failed " + top.id + " " + r.error.message : "youtube replied to @" + name);
     if (!r.error) sent++;
@@ -97,6 +109,12 @@ async function handle(body, env) {
       const from = v.from || {};
       if (!v.id || String(from.id) === String(env.IG_USER_ID)) continue; // ignore our own replies
       if (v.parent_id) continue;                                          // only top-level comments
+      const qr = quizReply(String(v.media?.id || ""), v.text, from.username || "there");
+      if (qr) {
+        const r = await post(`${v.id}/replies`, { message: qr }, env);
+        console.log("quiz reply to @" + (from.username || "?"), r.error ? "failed: " + r.error.message : "ok");
+        continue;
+      }
       const rule = ruleFor(v.text);
       if (!rule) continue;
 
